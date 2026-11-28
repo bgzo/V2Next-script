@@ -576,7 +576,7 @@ async function submit() {
   // return console.log('item', item)
 
   let url = `${location.origin}/t/${post.value.id}`
-  $.post(url, {content: submit_content, once: post.value.once}).then(
+  $.post({url, data: {content: submit_content, once: post.value.once}, dataType: 'text'}).then(
       // $.post(url, {content: submit_content, once: 123}).then(
       res => {
         // console.log('回复', res)
